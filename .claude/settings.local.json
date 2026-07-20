@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(npx tsc *)",
+      "Read(//c/Users/Beregabri/AppData/Local/**)",
+      "Bash(where chrome *)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Bash(cd \"c:\\\\Users\\\\Beregabri\\\\Documents\\\\VSCode\\\\Agente Gestion Gastos\")",
+      "Bash(seq 1 30)",
+      "Bash(curl -s http://127.0.0.1:8765/api/health)",
+      "Bash(echo \"UP\")",
+      "Bash(break)",
+      "Bash(taskkill //F //FI \"IMAGENAME eq python.exe\")",
+      "Bash(npx vitest *)"
+    ]
+  }
+}
